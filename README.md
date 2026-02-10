@@ -2,6 +2,10 @@
 
 Spring Boot REST API for Chitkara University placement assignment.
 
+## live URL
+https://bajaj-finanace-assignment.onrender.com
+
+
 ## 📋 Features
 
 - **POST /bfhl** - Handles 5 operations:
@@ -20,41 +24,6 @@ Spring Boot REST API for Chitkara University placement assignment.
 - Maven 3.6+
 - Docker (for containerized deployment)
 
-### Local Development
-
-1. **Clone the repository**
-```bash
-git clone <your-repo-url>
-cd Bajaj\ finance-company-project
-```
-
-2. **Update Configuration**
-Edit `src/main/resources/application.properties`:
-- Replace `your.email@chitkara.edu.in` with your actual Chitkara email
-
-3. **Build the project**
-```bash
-mvn clean package
-```
-
-4. **Run the application**
-```bash
-java -jar target/bfhl-api-0.0.1-SNAPSHOT.jar
-```
-
-The API will be available at `http://localhost:8080`
-
-## 🐳 Docker Deployment
-
-### Build Docker Image
-```bash
-docker build -t bfhl-api .
-```
-
-### Run Docker Container
-```bash
-docker run -p 8080:8080 bfhl-api
-```
 
 ## ☁️ Deploy to Render
 

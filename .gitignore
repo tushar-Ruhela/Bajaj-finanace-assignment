@@ -9,3 +9,5 @@ test-api.sh
 TESTING_GUIDE.md
 CODE_REVIEW_GUIDE.md
 CODE_EXPLANATION.md
+DEPLOYMENT_TESTING.md
+appliction.properties
