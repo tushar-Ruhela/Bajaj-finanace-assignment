@@ -1,0 +1,11 @@
+target/
+.mvn/
+*.log
+.DS_Store
+.idea/
+*.iml
+.vscode/
+test-api.sh
+TESTING_GUIDE.md
+CODE_REVIEW_GUIDE.md
+CODE_EXPLANATION.md
